@@ -1,0 +1,60 @@
+:root {
+  --color-bg: #f6f4ee;
+  --color-surface: #ffffff;
+  --color-ink: #171b18;
+  --color-ink-muted: #5b6259;
+  --color-line: #e2ded2;
+  --color-forest: #0f3d2e;
+  --color-forest-dim: #dbe6de;
+  --color-sun: #e8792b;
+  --color-sun-dim: #fbe6d5;
+  --color-danger: #b3261e;
+
+  --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  color: var(--color-ink);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--color-sun-dim);
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
+
+/* Visible keyboard focus everywhere, including custom buttons */
+:focus-visible {
+  outline: 2px solid var(--color-sun);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
